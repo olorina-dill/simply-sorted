@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simply Sorted — Dog Walking, Home Cleaning & Garden Tidy-ups · Edinburgh</title>
+<meta name="description" content="Simply Sorted — reliable dog walking, home cleaning, Airbnb turnovers and garden tidy-ups in Edinburgh. You relax. I've got this.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#36473a; --green-d:#2b3a2f; --gold:#c2a25e; --cream:#f5f1e7; --cream-2:#efe9da; --ink:#2c322d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.02em;line-height:1.15}
+  a{color:inherit}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-block;background:var(--gold);color:#2b2b2b;font-weight:600;text-decoration:none;
+       padding:15px 34px;border-radius:40px;font-size:1.05rem;transition:.2s;box-shadow:0 6px 18px rgba(54,71,58,.18)}
+  .btn:hover{transform:translateY(-2px);background:#cdae6c}
+  .btn-wa{background:#25D366;color:#fff}
+  .btn-wa:hover{background:#1ebe5a}
+
+  /* HERO */
+  header{background:var(--cream);text-align:center;padding:54px 0 0;position:relative;overflow:hidden}
+  header .logo{width:148px;height:148px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 8px 26px rgba(54,71,58,.22)}
+  header h1{font-size:clamp(2.7rem,8vw,4.4rem);color:var(--green);margin:18px 0 6px;letter-spacing:.08em}
+  .services-line{color:var(--green);letter-spacing:.18em;font-size:.82rem;font-weight:600;text-transform:uppercase}
+  .tagline{font-family:'Dancing Script',cursive;color:var(--gold);font-size:clamp(1.6rem,5vw,2.3rem);margin:14px 0 22px}
+  .hero-cta{margin-bottom:40px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .wave{display:block;width:100%;height:70px;margin-bottom:-6px}
+
+  /* SECTIONS */
+  section{padding:62px 0}
+  .eyebrow{text-align:center;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin-bottom:8px}
+  .sec-title{text-align:center;font-size:clamp(2rem,5vw,2.8rem);color:var(--green);margin-bottom:38px}
+
+  .services{background:var(--green);color:var(--cream)}
+  .services .eyebrow{color:var(--gold)}
+  .services .sec-title{color:var(--cream)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{background:rgba(255,255,255,.06);border:1px solid rgba(194,162,94,.35);border-radius:16px;padding:30px 26px;text-align:center}
+  .card .ic{font-size:2.4rem;margin-bottom:10px}
+  .card h3{color:var(--gold);font-size:1.7rem;margin-bottom:8px}
+  .card p{font-size:.97rem;color:#e6e1d2}
+  .extra{text-align:center;margin-top:26px;color:#e6e1d2;font-size:.98rem}
+  .extra b{color:var(--gold)}
+
+  .gallery .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .gallery img{width:100%;height:240px;object-fit:cover;border-radius:14px;box-shadow:0 6px 18px rgba(54,71,58,.16)}
+
+  .about{background:var(--cream-2)}
+  .about .row{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+  .about img{width:100%;border-radius:18px;box-shadow:0 10px 30px rgba(54,71,58,.2)}
+  .about h2{color:var(--green);font-size:2.4rem;margin-bottom:14px;text-align:left}
+  .about p{margin-bottom:14px}
+  .pill{display:inline-block;background:var(--green);color:var(--cream);padding:6px 16px;border-radius:30px;font-size:.85rem;margin:4px 6px 0 0}
+
+  .contact{background:var(--green);color:var(--cream);text-align:center}
+  .contact .sec-title,.contact h2{color:var(--cream)}
+  .contact p{max-width:560px;margin:0 auto 26px;color:#e6e1d2}
+  .contact-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+  .contact .meta{color:#cfc8b7;font-size:.92rem;margin-top:10px}
+  footer{background:var(--green-d);color:#b9c2b6;text-align:center;padding:26px 0;font-size:.85rem}
+  footer .tag{font-family:'Dancing Script',cursive;color:var(--gold);font-size:1.2rem}
+  @media(max-width:720px){ .about .row{grid-template-columns:1fr} .about h2{text-align:center} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <img class="logo" src="img/logo.jpg" alt="Simply Sorted logo">
+    <h1>SIMPLY SORTED</h1>
+    <div class="services-line">Dog Walking &nbsp;·&nbsp; Home Cleaning &nbsp;·&nbsp; Garden Tidy-ups</div>
+    <div class="tagline">You relax. I've got this.</div>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/447958265700?text=Hi%20Simply%20Sorted%2C%20I'd%20like%20a%20quote" id="wa">💬 Get a Quote</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#36473a" d="M0,40 C320,75 520,5 760,28 C1010,52 1180,72 1440,30 L1440,70 L0,70 Z"></path></svg>
+</header>
+
+<section class="services">
+  <div class="wrap">
+    <div class="eyebrow">What I do</div>
+    <h2 class="sec-title">Our Services</h2>
+    <div class="cards">
+      <div class="card"><div class="ic">🐕</div><h3>Dog Walking</h3><p>Reliable solo and small-group walks, rain or shine — keeping your dog happy, healthy and well-exercised while you're busy.</p></div>
+      <div class="card"><div class="ic">🏡</div><h3>Home Cleaning</h3><p>Regular or one-off cleans to a high standard, including <b>Airbnb &amp; rental turnovers</b> — spotless and ready between guests.</p></div>
+      <div class="card"><div class="ic">🌱</div><h3>Garden Tidy-ups</h3><p>Mowing, weeding, clearing and general upkeep to keep your outdoor space looking its best.</p></div>
+    </div>
+    <div class="extra">Proudly serving <b>Edinburgh</b> and the surrounding areas.</div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <div class="eyebrow">Gallery</div>
+    <h2 class="sec-title">Recent Work</h2>
+    <div class="grid">
+      <img src="img/walk1.jpg" alt="Dogs out on a walk">
+      <img src="img/park-pair.jpg" alt="Two dogs in the park">
+      <img src="img/two-doodles.jpg" alt="Two dogs">
+      <img src="img/walk3.jpg" alt="Dog walking in Edinburgh">
+      <img src="img/walk2.jpg" alt="Dog walking">
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="row">
+      <img src="img/kev-and-dog.jpg" alt="Kev, founder of Simply Sorted">
+      <div>
+        <h2>Hi, I'm Kev</h2>
+        <p>Simply Sorted is a local, Edinburgh-based service built on a simple idea: do a proper job, treat your home and your dog as if they were my own, and make your life easier.</p>
+        <p>Whether it's a daily walk, a thorough clean, an Airbnb turnaround or getting the garden back in shape — <b>you relax, I've got this.</b></p>
+        <div>
+          <span class="pill">Friendly &amp; reliable</span>
+          <span class="pill">Edinburgh based</span>
+          <span class="pill">Dog lover</span>
+          <span class="pill">Flexible hours</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's sort it</div>
+    <h2 class="sec-title">Get a free quote</h2>
+    <p>Tell me what you need and I'll get straight back to you. No fuss, no hard sell — just a fair price and a job done right.</p>
+    <div class="contact-cta">
+      <a class="btn btn-wa" href="https://wa.me/447958265700?text=Hi%20Simply%20Sorted%2C%20I'd%20like%20a%20quote">💬 Message on WhatsApp</a>
+      <a class="btn" href="mailto:simplysorted@mail.com">✉️ Email me</a>
+    </div>
+    <div class="meta">📍 Serving Edinburgh &amp; surrounding areas &nbsp;·&nbsp; ⭐ Find us on Google</div>
+  </div>
+</section>
+
+<footer>
+  <div class="tag">You relax. I've got this.</div>
+  <div style="margin-top:6px">© 2026 Simply Sorted · Dog Walking · Home Cleaning · Garden Tidy-ups · Edinburgh</div>
+</footer>
+
+</body>
+</html>
